@@ -1,1 +1,1 @@
-Welcome to the Tinx wiki!
+Welcome to the Tinx -Decentralized Operating system
